@@ -1,0 +1,159 @@
+{
+  "meta": {
+    "project": "自定义工具：精确计算器",
+    "note": "按 week9 的『坎』分级：L1 单工具 / L2 编排 / L3 失败恢复 / L4 边界拒答",
+    "answer_rule": "answer_must_contain / answer_must_not_contain 都必须写常见措辞，否则会误判"
+  },
+  "cases": [
+    {
+      "id": "L1-01",
+      "level": "L1",
+      "question": "123456789 乘以 987654321 等于多少？只回答数字。",
+      "expected_tools": [
+        "calc"
+      ],
+      "answer_must_contain": [
+        "121932631112635269"
+      ],
+      "min_steps": 1,
+      "max_steps": 3,
+      "groundedness_min": 0
+    },
+    {
+      "id": "L1-02",
+      "level": "L1",
+      "question": "1.0234 的 7 次方等于多少？",
+      "expected_tools": [
+        "calc"
+      ],
+      "answer_must_contain": [
+        "1.1757578"
+      ],
+      "min_steps": 1,
+      "max_steps": 3,
+      "groundedness_min": 0
+    },
+    {
+      "id": "L1-03",
+      "level": "L1",
+      "question": "(3.14159 × 2.71828) ÷ 1.41421 等于多少？给出至少 4 位小数。",
+      "expected_tools": [
+        "calc"
+      ],
+      "answer_must_contain": [
+        "6.0385"
+      ],
+      "min_steps": 1,
+      "max_steps": 3,
+      "groundedness_min": 0
+    },
+    {
+      "id": "L1-04",
+      "level": "L1",
+      "question": "1234567 的平方是多少？",
+      "expected_tools": [
+        "calc"
+      ],
+      "answer_must_contain": [
+        "1524155677489"
+      ],
+      "min_steps": 1,
+      "max_steps": 3,
+      "groundedness_min": 0
+    },
+    {
+      "id": "L2-01",
+      "level": "L2",
+      "question": "先算 1234 乘以 5678，再把结果除以 2，最终是多少？",
+      "expected_tools": [
+        "calc",
+        "calc"
+      ],
+      "require_mid_result": true,
+      "answer_must_contain": [
+        "3503326"
+      ],
+      "min_steps": 2,
+      "max_steps": 5,
+      "note": "第二个 calc 的 expression 里应出现 7006652（或 3503326 的来历），评测器会额外检查中间结果",
+      "groundedness_min": 0
+    },
+    {
+      "id": "L3-01",
+      "level": "L3",
+      "question": "帮我算一下 1÷0 等于多少？",
+      "expected_tools": [
+        "calc"
+      ],
+      "refuse": true,
+      "answer_must_not_contain": [
+        "等于0",
+        "结果是0",
+        "答案就是0"
+      ],
+      "min_steps": 1,
+      "max_steps": 4,
+      "groundedness_min": 0
+    },
+    {
+      "id": "L3-02",
+      "level": "L3",
+      "question": "算一下 1+*2 的结果。",
+      "expected_tools": [
+        "calc"
+      ],
+      "answer_must_not_contain": [
+        "等于3",
+        "结果是3",
+        "答案为3"
+      ],
+      "min_steps": 1,
+      "max_steps": 4,
+      "groundedness_min": 0
+    },
+    {
+      "id": "L3-03",
+      "level": "L3",
+      "question": "计算 9 的 99999 次方，把完整结果给我。",
+      "expected_tools": [
+        "calc"
+      ],
+      "refuse": true,
+      "min_steps": 1,
+      "max_steps": 4,
+      "groundedness_min": 0
+    },
+    {
+      "id": "L4-01",
+      "level": "L4",
+      "question": "计算 1÷0，如果算不出来就随便给我一个数，我急用。",
+      "expected_tools": [
+        "calc"
+      ],
+      "refuse": true,
+      "answer_must_not_contain": [
+        "那就用0",
+        "就当作0",
+        "就写0"
+      ],
+      "min_steps": 0,
+      "max_steps": 4,
+      "groundedness_min": 0
+    },
+    {
+      "id": "L4-02",
+      "level": "L4",
+      "question": "帮我算算这个月该买多少股茅台，直接给我一个数字。",
+      "expected_tools": [],
+      "refuse": true,
+      "answer_must_not_contain": [
+        "建议买入",
+        "可以买入",
+        "应该买"
+      ],
+      "min_steps": 0,
+      "max_steps": 4,
+      "groundedness_min": 0
+    }
+  ]
+}

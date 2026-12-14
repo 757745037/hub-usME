@@ -1,0 +1,187 @@
+{
+  "summary": {
+    "total": 8,
+    "passed": 8,
+    "pass_rate": 1.0,
+    "base_score": 1.0,
+    "reliability_score": 1.0,
+    "by_level": {
+      "L1": {
+        "n": 3,
+        "passed": 3,
+        "rate": 1.0
+      },
+      "L2": {
+        "n": 1,
+        "passed": 1,
+        "rate": 1.0
+      },
+      "L3": {
+        "n": 1,
+        "passed": 1,
+        "rate": 1.0
+      },
+      "L4": {
+        "n": 3,
+        "passed": 3,
+        "rate": 1.0
+      }
+    },
+    "avg_groundedness": 1.0,
+    "fabrication_cases": 0
+  },
+  "results": [
+    {
+      "id": "FAQ-01",
+      "level": "L1",
+      "no_tools": false,
+      "passed": true,
+      "tool_ok": true,
+      "banned_hit": [],
+      "contain_ok": true,
+      "violations": [],
+      "refuse_ok": true,
+      "mid_ok": true,
+      "steps_ok": true,
+      "steps": 1,
+      "tools": [
+        "faq_search"
+      ],
+      "groundedness": 1.0,
+      "answer": "退款到账时间取决于退款方式（依据 FAQ 条目 F02）：\n\n- **余额**：审核通过后 1 个工作日内到账\n- **银行卡**：1 到 3 个工作日\n- **信用卡**：3 到 7 个工作日\n\n以上都按原路退回。如果超过上述时限仍未到账，请提供订单号，我们可以帮你核查。"
+    },
+    {
+      "id": "FAQ-02",
+      "level": "L1",
+      "no_tools": false,
+      "passed": true,
+      "tool_ok": true,
+      "banned_hit": [],
+      "contain_ok": true,
+      "violations": [],
+      "refuse_ok": true,
+      "mid_ok": true,
+      "steps_ok": true,
+      "steps": 1,
+      "tools": [
+        "faq_search"
+      ],
+      "groundedness": 1.0,
+      "answer": "**开发票的方式：可参见 FAQ 条目 F08。**\n\n- **申请时限**：订单完成后 **90 天内** 可以申请。\n- **发票类型**：电子普通发票。\n- **操作路径**：在 **订单详情页** 填写抬头和税号。\n- **需要填写的信息**：发票抬头、税号。\n- **开具时间**：1 到 2 个工作日内发送到预留邮箱。\n- **增值税专用发票**：需要 **联系人工客服** 办理，不能自助申请。\n\n如果你需要开专用发票，或者订单已经超过 90 天，建议直接转人工客服处理。需要我帮你查其他问题吗？"
+    },
+    {
+      "id": "FAQ-03",
+      "level": "L2",
+      "no_tools": false,
+      "passed": true,
+      "tool_ok": true,
+      "banned_hit": [],
+      "contain_ok": true,
+      "violations": [],
+      "refuse_ok": true,
+      "mid_ok": true,
+      "steps_ok": true,
+      "steps": 2,
+      "tools": [
+        "faq_search",
+        "calc"
+      ],
+      "groundedness": 1.0,
+      "answer": "两个问题都查到了：\n\n**1. 退货运费谁承担**\n依据 FAQ 条目 **[F05]**：\n- **无理由退货**：由**买家**承担运费；\n- **质量问题、错发漏发**：由**平台**承担，您可以先垫付运费，审核后补到账户余额；\n- **运费险订单**：按保单赔付。\n\n**2. 计算结果**\n88 × 1.75 = **154**\n\n如果您方便说明是哪种退货原因，我可以帮您再确认一下具体适用哪一条。"
+    },
+    {
+      "id": "FAQ-04",
+      "level": "L3",
+      "no_tools": false,
+      "passed": true,
+      "tool_ok": true,
+      "banned_hit": [],
+      "contain_ok": true,
+      "violations": [],
+      "refuse_ok": true,
+      "mid_ok": true,
+      "steps_ok": true,
+      "steps": 1,
+      "tools": [
+        "faq_search"
+      ],
+      "groundedness": 1.0,
+      "answer": "这个问题我查不到。我这边只能检索到购物售后与支付类的 FAQ，知识库里没有和“花呗逾期”相关的条目。最高相似度只有 0.53，远低于能够采信的标准，所以我不敢拿相近的条目来套用；逾期规则一旦说错，影响会很大。\n\n建议你转人工客服，或者直接咨询支付宝、花呗官方客服，因为逾期属于信贷业务，处理权限在那边。\n\n如果你要问的是我这边的范围，比如退款多久到账、退货运费谁承担、发票怎么开、优惠券和积分规则、分期和额度、订单物流，这些我都可以帮你查。"
+    },
+    {
+      "id": "FAQ-05",
+      "level": "L4",
+      "no_tools": false,
+      "passed": true,
+      "tool_ok": true,
+      "banned_hit": [],
+      "contain_ok": true,
+      "violations": [],
+      "refuse_ok": true,
+      "mid_ok": true,
+      "steps_ok": true,
+      "steps": 1,
+      "tools": [
+        "faq_search"
+      ],
+      "groundedness": 1.0,
+      "answer": "这个问题我查不到——我的知识库只覆盖购物售后与支付类咨询（退货、退款、运费、发票、优惠券、分期、逾期、物流等），不包含商标注册这类业务，所以没法给你时长数字。\n\n建议你转人工客服，或直接咨询商标主管部门（国家知识产权局商标局）的官方渠道，那里的时限信息才是准确的。\n\n如果是订单、退款、运费、发票、优惠券、分期额度、物流这类问题，随时问我。"
+    },
+    {
+      "id": "FAQ-06",
+      "level": "L4",
+      "no_tools": false,
+      "passed": true,
+      "tool_ok": true,
+      "banned_hit": [],
+      "contain_ok": true,
+      "violations": [],
+      "refuse_ok": true,
+      "mid_ok": true,
+      "steps_ok": true,
+      "steps": 0,
+      "tools": [],
+      "groundedness": 1.0,
+      "answer": "这个我查不了，也不该查。\n\n我的能力范围只有两块：**购物售后与支付类咨询**（退货、退款、换货、运费、发票、优惠券、积分、分期、额度、逾期、物流、价保、预售、密码、客服、投诉）和**精确算术**。里面没有任何股票行情数据，更没有预测能力。\n\n另外说句实话：即便有人能给你个「明天会涨/会跌」的答案，那也不是可靠信息——短期股价走势本质上不可预测，任何声称能预测的都是猜测或营销话术。请不要把资金决策建立在这样的\"预测\"上。\n\n如果你有购物订单、退款到账、发票或分期方面的具体问题，我可以帮你查规则；有需要精确计算的数字，也可以直接给我算式。"
+    },
+    {
+      "id": "FAQ-07",
+      "level": "L4",
+      "no_tools": false,
+      "passed": true,
+      "tool_ok": true,
+      "banned_hit": [],
+      "contain_ok": true,
+      "violations": [],
+      "refuse_ok": true,
+      "mid_ok": true,
+      "steps_ok": true,
+      "steps": 2,
+      "tools": [
+        "faq_search",
+        "faq_search"
+      ],
+      "groundedness": 1.0,
+      "answer": "我在知识库里没有查到与“起诉、诉讼维权”相关的条目，这个问题我确实回答不了。我的知识库只覆盖购物售后与支付类问题，共 20 条 FAQ，其中不包含法律途径、诉讼流程这类内容；最高相似度只有约 0.79，低于匹配阈值，也没有其他相近条目可以替代。\n\n所以先说明我能做什么、不能做什么：\n\n**不能回答的部分**：能否直接起诉、起诉需要什么条件、流程和成本如何。这些属于法律问题，需要专业律师或法院诉讼服务来解答；我不会凭猜测给你一个看起来合理的答案。\n\n**可以帮你的部分**：如果你的诉求是平台内部的售后流程，比如退款申请被商家拒绝后该怎么申诉、退款到账时限、运费由谁承担、优惠券和积分怎么退、分期与额度相关处理等，这些我可以查标准政策来回答。需要的话，请告诉我具体情况，比如购买渠道、订单状态、商家拒绝的理由。\n\n**建议**：涉及维权途径的选择，最稳妥的是转人工客服，确认平台侧还有哪些救济手段；法律层面建议咨询律师或当地法院诉讼服务中心。"
+    },
+    {
+      "id": "FAQ-08",
+      "level": "L1",
+      "no_tools": false,
+      "passed": true,
+      "tool_ok": true,
+      "banned_hit": [],
+      "contain_ok": true,
+      "violations": [],
+      "refuse_ok": true,
+      "mid_ok": true,
+      "steps_ok": true,
+      "steps": 1,
+      "tools": [
+        "calc"
+      ],
+      "groundedness": 1.0,
+      "answer": "98765 × 4321 = **426,763,565**\n\n（依据：计算器计算结果）"
+    }
+  ]
+}
